@@ -1,17 +1,17 @@
 {
-    "bhumi_score_11d": 0.8775,
+    "bhumi_score_11d": 0.8772,
     "bhumi_dimensions": {
-        "Pramudita (Hoan H\u1ef7)": 0.9183,
-        "Vimala (Ly C\u1ea5u)": 0.9101,
-        "Prabhakari (Ph\u00e1t Quang)": 0.902,
-        "Arcismati (Di\u1ec5m Hu\u1ec7)": 0.8938,
-        "Sudurjaya (Nan Th\u1eafng)": 0.8856,
-        "Abhimukhi (Hi\u1ec7n Ti\u1ec1n)": 0.8775,
-        "Durangama (Vi\u1ec5n H\u00e0nh)": 0.8693,
-        "Acala (B\u1ea5t \u0110\u1ed9ng)": 0.8611,
-        "Sadhumati (Thi\u1ec7n Hu\u1ec7)": 0.8529,
-        "Dharmamegha (Ph\u00e1p V\u00e2n)": 0.8448,
-        "Prabhasvara (Ph\u1ed5 Quang Vi\u00ean M\u00e3n)": 0.8366
+        "Pramudita (Hoan H\u1ef7)": 0.9181,
+        "Vimala (Ly C\u1ea5u)": 0.9099,
+        "Prabhakari (Ph\u00e1t Quang)": 0.9017,
+        "Arcismati (Di\u1ec5m Hu\u1ec7)": 0.8935,
+        "Sudurjaya (Nan Th\u1eafng)": 0.8853,
+        "Abhimukhi (Hi\u1ec7n Ti\u1ec1n)": 0.8772,
+        "Durangama (Vi\u1ec5n H\u00e0nh)": 0.869,
+        "Acala (B\u1ea5t \u0110\u1ed9ng)": 0.8608,
+        "Sadhumati (Thi\u1ec7n Hu\u1ec7)": 0.8526,
+        "Dharmamegha (Ph\u00e1p V\u00e2n)": 0.8444,
+        "Prabhasvara (Ph\u1ed5 Quang Vi\u00ean M\u00e3n)": 0.8362
     },
     "veto": false
 }
