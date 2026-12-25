@@ -1,25 +1,25 @@
 {
     "epoch_simulation": {
         "retina": {
-            "focal_bias": 18639.3499,
+            "focal_bias": 33545.6718,
             "status": "Simulated_Active"
         },
         "cochlea": {
-            "resonance_hz": 1031510242.0,
+            "resonance_hz": 93791492.0,
             "status": "Simulated_Active"
         },
         "tactile": {
-            "pain_threshold": 0.6676,
+            "pain_threshold": 0.668,
             "status": "Simulated_Active"
         },
         "olfactory": {
-            "ligand_binding": 3890.9898,
+            "ligand_binding": 52839.8446,
             "status": "Simulated_Active"
         },
         "motor": {
             "actuation_pulse": [
-                0.8338,
-                0.1662
+                0.834,
+                0.166
             ],
             "status": "Simulated_Active"
         },
@@ -28,7 +28,7 @@
             "status": "Simulated_Active"
         },
         "monad": {
-            "invariant_reflection": 0.8338,
+            "invariant_reflection": 0.834,
             "status": "Simulated_Active"
         },
         "shunya": {
@@ -44,7 +44,7 @@
             "status": "Simulated_Active"
         },
         "nexus": {
-            "omni_junction_stability": 0.6662,
+            "omni_junction_stability": 0.666,
             "status": "Simulated_Active"
         }
     }
