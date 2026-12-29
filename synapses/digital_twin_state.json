@@ -1,11 +1,11 @@
 {
     "epoch_simulation": {
         "retina": {
-            "focal_bias": 2225.047,
+            "focal_bias": 9543.3553,
             "status": "Simulated_Active"
         },
         "cochlea": {
-            "resonance_hz": 314857430.0,
+            "resonance_hz": 442334806.0,
             "status": "Simulated_Active"
         },
         "tactile": {
@@ -13,7 +13,7 @@
             "status": "Simulated_Active"
         },
         "olfactory": {
-            "ligand_binding": 25016.7981,
+            "ligand_binding": 12065.6883,
             "status": "Simulated_Active"
         },
         "motor": {
